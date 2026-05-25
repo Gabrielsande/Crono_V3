@@ -1,0 +1,19 @@
+{
+  "name": "Crono — Sem Procrastinação",
+  "short_name": "Crono",
+  "description": "Dashboard de produtividade pessoal com agenda, metas e Pomodoro",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0e0e0e",
+  "theme_color": "#0e0e0e",
+  "orientation": "any",
+  "lang": "pt-BR",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Hoje", "url": "./index.html", "description": "Abrir agenda de hoje" }
+  ]
+}
